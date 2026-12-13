@@ -940,48 +940,7 @@ const DEFAULT_CATEGORIES = [
   { slug: "fashion", name: "الموضة", icon: "👕" }
 ];
 
-const DEFAULT_PRODUCTS = [
-  { id: 1, slug: "iphone-17-pro-max", name: "iPhone 17 Pro Max", cat: "smartphones", brand: "Apple", price: 14999, old: 16499, stock: 25, rating: 4.9, reviews: 128, featured: 1, trending: 1, isNew: 0, vip: 1,
-    img: svgImage("iPhone 17 Pro Max", "#d4af37", "#111827"),
-    variants: [{ name: "اللون", values: ["أسود تيتانيوم", "أبيض فضي", "ذهبي", "أزرق صحراوي"] }, { name: "التخزين", values: ["256GB", "512GB", "1TB"] }],
-    specs: [["الشاشة", "6.9 بوصة OLED ProMotion 120Hz"], ["المعالج", "A19 Pro"], ["الكاميرا", "ثلاثية 48MP + 48MP + 12MP"], ["البطارية", "4,765 mAh"]] },
-  { id: 2, slug: "samsung-galaxy-s25-ultra", name: "Samsung Galaxy S25 Ultra", cat: "smartphones", brand: "Samsung", price: 11999, old: 13499, stock: 18, rating: 4.8, reviews: 96, featured: 1, trending: 1, isNew: 0,
-    img: svgImage("Galaxy S25 Ultra", "#d1d5db", "#93c5fd", true),
-    variants: [{ name: "اللون", values: ["تيتانيوم أسود", "تيتانيوم رمادي", "تيتانيوم أزرق"] }, { name: "التخزين", values: ["256GB", "512GB"] }],
-    specs: [["الشاشة", "6.9 بوصة Dynamic AMOLED 120Hz"], ["المعالج", "Snapdragon 8 Elite"], ["الكاميرا", "رباعية 200MP"], ["البطارية", "5,000 mAh"]] },
-  { id: 3, slug: "airpods-pro-3", name: "AirPods Pro 3", cat: "electronics", brand: "Apple", price: 2499, old: 2999, stock: 40, rating: 4.7, reviews: 210, featured: 1, trending: 0, isNew: 0,
-    img: svgImage("AirPods Pro 3", "#d1d5db", "#93c5fd", true),
-    variants: [{ name: "الضمان", values: ["ضمان سنة", "ضمان سنتين"] }],
-    specs: [["عزل الضجيج", "Active Noise Cancellation"], ["الاستقلال", "حتى 30 ساعة مع العلبة"], ["مقاومة الماء", "IP54"]] },
-  { id: 4, slug: "apple-watch-ultra-3", name: "Apple Watch Ultra 3", cat: "smartwatches", brand: "Apple", price: 4999, old: 5499, stock: 12, rating: 4.8, reviews: 64, featured: 1, trending: 1, isNew: 0,
-    img: svgImage("Watch Ultra 3", "#d1d5db", "#93c5fd", true),
-    variants: [{ name: "الحجم", values: ["49mm", "46mm"] }],
-    specs: [["الشاشة", "LTPO OLED 3000 nits"], ["الاستقلال", "حتى 72 ساعة"], ["مقاومة الماء", "100m"]] },
-  { id: 5, slug: "sony-wh-1000xm6", name: "Sony WH-1000XM6", cat: "electronics", brand: "Sony", price: 3899, old: 4299, stock: 15, rating: 4.9, reviews: 88, featured: 0, trending: 1, isNew: 0,
-    img: svgImage("Sony WH-1000XM6", "#d1d5db", "#93c5fd", true),
-    variants: [{ name: "اللون", values: ["أسود", "فضي", "أزرق"] }],
-    specs: [["إلغاء الضجيج", "Adaptive ANC"], ["الاستقلال", "حتى 40 ساعة"], ["الصوت", "Hi-Res Audio"]] },
-  { id: 6, slug: "macbook-air-m4", name: "MacBook Air M4", cat: "computers", brand: "Apple", price: 15999, old: 17499, stock: 8, rating: 4.9, reviews: 47, featured: 1, trending: 0, isNew: 0,
-    img: svgImage("MacBook Air M4", "#d1d5db", "#93c5fd", true),
-    variants: [{ name: "اللون", values: ["فضي", "أسود فضائي", "ذهبي"] }, { name: "الذاكرة", values: ["16GB", "24GB"] }],
-    specs: [["المعالج", "Apple M4"], ["الشاشة", "13.6 بوصة Liquid Retina"], ["الوزن", "1.24 كغ"]] },
-  { id: 7, slug: "ps5-pro", name: "PS5 Pro", cat: "electronics", brand: "Sony", price: 7499, old: 7999, stock: 10, rating: 4.7, reviews: 53, featured: 0, trending: 0, isNew: 0,
-    img: svgImage("PS5 Pro", "#d1d5db", "#93c5fd", true),
-    variants: [{ name: "الإصدار", values: ["رقمي", "مع قرص"] }],
-    specs: [["الأداء", "8K / 120fps"], ["التخزين", "2TB SSD"]] },
-  { id: 8, slug: "jbl-xtreme-4", name: "JBL Xtreme 4", cat: "electronics", brand: "JBL", price: 999, old: 1299, stock: 30, rating: 4.5, reviews: 142, featured: 0, trending: 0, isNew: 0,
-    img: svgImage("JBL Xtreme 4", "#d1d5db", "#93c5fd", true),
-    variants: [],
-    specs: [["الاستقلال", "حتى 24 ساعة"], ["مقاومة الماء", "IP67"]] },
-  { id: 9, slug: "nike-air-max-270", name: "Nike Air Max 270", cat: "fashion", brand: "Nike", price: 1199, old: 1399, stock: 22, rating: 4.6, reviews: 177, featured: 0, trending: 1, isNew: 0,
-    img: svgImage("Nike Air Max 270", "#d1d5db", "#93c5fd", true),
-    variants: [{ name: "المقاس", values: ["40", "41", "42", "43", "44", "45"] }, { name: "اللون", values: ["أسود", "أبيض", "برتقالي"] }],
-    specs: [["النوع", "رياضي"], ["النعل", "هوائي Air Max"]] },
-  { id: 10, slug: "anker-power-bank-20k", name: "Anker Power Bank 20K", cat: "accessories", brand: "Anker", price: 449, old: 549, stock: 60, rating: 4.7, reviews: 231, featured: 0, trending: 0, isNew: 0,
-    img: svgImage("Power Bank 20K", "#d1d5db", "#93c5fd", true),
-    variants: [],
-    specs: [["السعة", "20,000 mAh"], ["الشحن", "65W USB-C"]] }
-];
+
 
 function readStore(key, fallback) {
   try {
